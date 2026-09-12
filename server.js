@@ -2,7 +2,7 @@
 const https = require("https");
 const http  = require("http");
 
-const SOURCE_URL  = "http://36.50.134.206:5000/api/taixiu/history";
+const SOURCE_URL  = "https://amongst-plots-called-dining.trycloudflare.com/api/tx";
 const PORT        = process.env.PORT || 3000;
 const HISTORY_MAX = 800;
 
