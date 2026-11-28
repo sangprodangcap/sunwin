@@ -1,16 +1,18 @@
 {
   "name": "taixiu-mirror",
   "version": "1.0.0",
-  "description": "Realtime mirror API Tài Xỉu — @sewdangcap",
+  "description": "Realtime mirror API Tai Xiu — @sewdangcap",
   "main": "server.js",
+  "license": "MIT",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
   },
   "dependencies": {
-    "express": "^4.22.3"
+    "express": "^4.18.2"
   }
 }
