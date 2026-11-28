@@ -1,7 +1,7 @@
 {
-  "name": "sicbo-prediction-api",
+  "name": "taixiu-mirror",
   "version": "1.0.0",
-  "description": "SicBo Prediction API — Công Thức 68GB + Markov Chain | DEV @sewdangcap",
+  "description": "Realtime mirror API Tài Xỉu — @sewdangcap",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -11,9 +11,6 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.18.2"
-  },
-  "author": "@sewdangcap",
-  "license": "MIT"
+    "express": "^4.22.3"
+  }
 }
